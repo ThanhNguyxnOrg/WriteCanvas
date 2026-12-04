@@ -1,20 +1,2 @@
-# Review ownership, aligned with the central Agent policy in
-# ThanhNguyxnOrg/.github (agent-policy.json).
-#
-# Only the paths a person always reads are listed. There is deliberately no `*`
-# entry: routine dependency updates are classified by ThanhNguyxnAgent against
-# the central policy, and a pull request it holds is routed to the owner anyway.
-# Adding a `*` here would request a review on every dependency bump and turn the
-# notification into noise.
-#
-# Replace @RealThanhNguyxn with an organisation team such as
-# @ThanhNguyxnOrg/owners if the project grows past one maintainer.
-
-# Electron main process and the context-isolated preload bridge: file system
-# access, IPC, and the boundary the renderer cannot cross.
-/main/              @RealThanhNguyxn
-/preload.js         @RealThanhNguyxn
-
-# Licensing and the release notes are legal and product records.
-/LICENSE            @RealThanhNguyxn
-/CHANGELOG.md       @RealThanhNguyxn
+# Synced centrally by ThanhNguyxnAgent. Edit the source in ThanhNguyxnOrg/.github.
+* @ThanhNguyxnOrg/owner
