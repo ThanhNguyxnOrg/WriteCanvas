@@ -6,15 +6,12 @@
 # the central policy, and a pull request it holds is routed to the owner anyway.
 # Adding a `*` here would request a review on every dependency bump and turn the
 # notification into noise.
-#
-# Replace @RealThanhNguyxn with an organisation team such as
-# @ThanhNguyxnOrg/owners if the project grows past one maintainer.
 
 # Electron main process and the context-isolated preload bridge: file system
 # access, IPC, and the boundary the renderer cannot cross.
-/main/              @RealThanhNguyxn
-/preload.js         @RealThanhNguyxn
+/main/              @ThanhNguyxnOrg/owner
+/preload.js         @ThanhNguyxnOrg/owner
 
 # Licensing and the release notes are legal and product records.
-/LICENSE            @RealThanhNguyxn
-/CHANGELOG.md       @RealThanhNguyxn
+/LICENSE            @ThanhNguyxnOrg/owner
+/CHANGELOG.md       @ThanhNguyxnOrg/owner
