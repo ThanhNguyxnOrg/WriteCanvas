@@ -7,11 +7,14 @@ three rather than as a special case plus a fallback.
 
 | | Windows | macOS | Linux |
 |---|---|---|---|
-| Run from source | yes | yes | yes |
+| Run from source | yes | macOS 13 or later | yes |
 | Installer | NSIS x64 | DMG x64 + arm64 | AppImage x64 + arm64, deb x64 |
 | Interface modifier | `Ctrl` | `⌘` | `Ctrl` |
 | Redo chord | `Ctrl+Y` | `⇧⌘Z` | `Ctrl+Y` |
 | Page navigation | `Ctrl+PageUp/Down` | `⌃PageUp/Down` (`⌘` also works) | `Ctrl+PageUp/Down` |
+
+Electron 45 requires macOS 13 or later, including for the DMG, and no longer
+supports 32-bit Windows, 32-bit ARM Linux, or the Unity desktop on Linux.
 
 Build them with `npm run dist`; `npm run pack` produces an unpacked directory for
 the current OS only. `electron-builder` needs no extra toolchain for the targets

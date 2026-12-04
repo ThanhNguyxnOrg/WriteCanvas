@@ -66,10 +66,7 @@
     "gifenc": "^1.0.3"
   },
   "devDependencies": {
-    "electron": "^38.0.0",
+    "electron": "^45.6.1",
     "electron-builder": "^25.1.8"
-  },
-  "allowScripts": {
-    "electron@38.8.6": true
   }
 }
