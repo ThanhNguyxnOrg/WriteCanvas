@@ -4,13 +4,15 @@
 
 | Requirement | Notes |
 |---|---|
-| Node.js 22.13+ or 24 | The library lock needs the built-in `node:sqlite` module. Electron embeds Node 22; CI also tests Node 24. |
+| Node.js 22.13+ or 24 | The library lock needs the built-in `node:sqlite` module. CI also tests Node 24. |
 | npm 10 or newer | Uses the committed `package-lock.json`. |
 | Windows, macOS or Linux | All three are supported for development, not just for running. |
 
-Electron 38 and `electron-builder` are dev dependencies, so `npm ci` is the only
-install step. There is no bundler, no transpiler and no build step for the
-renderer: `src/index.html` loads the ES modules in `src/js/` directly.
+Electron and `electron-builder` are dev dependencies. Run `npm ci` to install
+them. Electron downloads its binary on first launch, or you can download it
+ahead of time with `npm exec -- install-electron`. There is no bundler,
+transpiler or build step for the renderer: `src/index.html` loads the ES
+modules in `src/js/` directly.
 
 ```bash
 git clone https://github.com/ThanhNguyxnOrg/WriteCanvas.git
