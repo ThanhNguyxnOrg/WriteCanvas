@@ -301,3 +301,11 @@ whose installers were the first ones that ran; those builds have been withdrawn.
 - allow one writer per library folder ([d2b7f30](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/d2b7f30ce23801a951a516344ea947ab42d1c625))
 - keep the writer until library operations finish ([42ef478](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/42ef4783416ddbeec7641519ca087e6160e50755))
 
+## [1.3.4] - 2026-12-07
+
+### Other changes
+
+- Upgrade Electron to 45.6.1 ([deeea52](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/deeea52b79d9cbc4926813cf5021bbefb12602bf))
+- Upgrade Electron Builder to 26.18.0 ([b06ca90](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/b06ca90ea40e27855ca5be648337bbbd534fe9ae))
+- test(ci): expect workflow_run instead of pull_request_target for Agent signal (#16) ([ad9faed](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/ad9faed7c7c83e7da89129a182cb91e41b815d5e))
+
