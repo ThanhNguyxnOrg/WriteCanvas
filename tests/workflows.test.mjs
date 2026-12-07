@@ -76,17 +76,18 @@ test('the same action is pinned to the same major in every workflow', () => {
   }
 })
 
-test('pull_request_target is restricted to the metadata-only Agent signal', () => {
+test('no workflow uses pull_request_target and Agent signal stays metadata-only', () => {
   const triggered = files.filter(f => /^\s*pull_request_target:/m.test(read(f)))
-  assert.deepEqual(triggered, ['agent-pr-signal.yml'])
+  assert.deepEqual(triggered, [])
 
   const signal = read('agent-pr-signal.yml')
+  assert.match(signal, /^\s+workflow_run:/m)
   assert.match(signal, /^permissions:\s*\{\}/m)
   assert.match(signal, /^\s+permissions:\s*\{\}/m)
   assert.match(signal, /EVENT_PR_HEAD_SHA:/)
   assert.match(signal, /actions\/upload-artifact@/)
 
-  // The target-context workflow must not receive credentials, execute PR code,
+  // The signal workflow must not receive credentials, execute PR code,
   // check out a repository, or request a write-capable token.
   assert.doesNotMatch(
     signal,
