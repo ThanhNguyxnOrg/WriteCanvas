@@ -309,3 +309,9 @@ whose installers were the first ones that ran; those builds have been withdrawn.
 - Upgrade Electron Builder to 26.18.0 ([b06ca90](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/b06ca90ea40e27855ca5be648337bbbd534fe9ae))
 - test(ci): expect workflow_run instead of pull_request_target for Agent signal (#16) ([ad9faed](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/ad9faed7c7c83e7da89129a182cb91e41b815d5e))
 
+## [1.3.5] - 2026-12-13
+
+### Other changes
+
+- chore(deps)(deps-dev): bump electron (#18) ([60acbfa](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/60acbfaf468f53467e5f9b53d226af2ad3ab466c))
+
