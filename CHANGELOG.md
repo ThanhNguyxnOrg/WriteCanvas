@@ -315,3 +315,9 @@ whose installers were the first ones that ran; those builds have been withdrawn.
 
 - chore(deps)(deps-dev): bump electron (#18) ([60acbfa](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/60acbfaf468f53467e5f9b53d226af2ad3ab466c))
 
+## [1.3.6] - 2026-12-20
+
+### Other changes
+
+- chore(deps)(deps-dev): bump electron (#20) ([ee20b0a](https://github.com/ThanhNguyxnOrg/WriteCanvas/commit/ee20b0a4ab4b49e686dc1243bcd84496dedee894))
+
